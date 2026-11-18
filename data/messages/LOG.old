@@ -1,3 +1,9 @@
-2026/11/11-19:43:53.918 65ac Recovering log #1999
-2026/11/11-19:43:53.920 65ac Delete type=0 #1999
-2026/11/11-19:43:53.920 65ac Delete type=3 #1998
+2026/11/18-19:45:32.770 4038 Log #2010: 0 ops saved to Table #2012 OK
+2026/11/18-19:45:32.775 4038 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/messages/002010.log: OK
+2026/11/18-19:45:32.786 4038 Table #2006: 85 entries OK
+2026/11/18-19:45:32.798 4038 Table #2007: 90 entries OK
+2026/11/18-19:45:32.809 4038 Table #2008: 56 entries OK
+2026/11/18-19:45:32.818 4038 Table #2009: 25 entries OK
+2026/11/18-19:45:32.820 4038 Table #2011: 320 entries OK
+2026/11/18-19:45:32.824 4038 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/messages/MANIFEST-002002: OK
+2026/11/18-19:45:32.827 4038 **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/messages; recovered 5 files; 8553022 bytes. Some data may have been lost. ****

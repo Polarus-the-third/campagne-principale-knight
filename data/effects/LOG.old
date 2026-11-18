@@ -1,3 +1,4 @@
-2026/11/11-19:43:53.849 f88 Recovering log #75
-2026/11/11-19:43:53.851 f88 Delete type=0 #75
-2026/11/11-19:43:53.851 f88 Delete type=3 #74
+2026/11/18-19:45:32.526 3e38 Log #80: 0 ops saved to Table #81 OK
+2026/11/18-19:45:32.528 3e38 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/effects/000080.log: OK
+2026/11/18-19:45:32.530 3e38 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/effects/MANIFEST-000078: OK
+2026/11/18-19:45:32.533 3e38 **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/effects; recovered 0 files; 0 bytes. Some data may have been lost. ****
