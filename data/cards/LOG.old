@@ -1,4 +1,1 @@
-2026/11/18-19:45:32.722 6708 Log #981: 0 ops saved to Table #982 OK
-2026/11/18-19:45:32.725 6708 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/cards/000981.log: OK
-2026/11/18-19:45:32.728 6708 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/cards/MANIFEST-000979: OK
-2026/11/18-19:45:32.731 6708 **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/cards; recovered 0 files; 0 bytes. Some data may have been lost. ****
+2026/11/18-19:45:32.750 6708 Delete type=3 #1
