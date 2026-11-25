@@ -1,24 +1,9 @@
-2026/11/22-12:44:20.322702 7f5df3ef40 Recovering log #1453
-2026/11/22-12:44:20.333058 7f5df3ef40 Level-0 table #1456: started
-2026/11/22-12:44:20.352204 7f5df3ef40 Level-0 table #1456: 62764 bytes OK
-2026/11/22-12:44:20.376499 7f5df3ef40 Delete type=3 #1451
-2026/11/22-12:44:20.376731 7f5df3ef40 Delete type=2 #1447
-2026/11/22-12:44:20.377891 7f5df3ef40 Delete type=0 #1453
-2026/11/22-12:44:20.378225 7f5df3ef40 Delete type=2 #1452
-2026/11/22-12:44:25.154363 7f5c8bff40 Compacting 1@0 + 1@1 files
-2026/11/22-12:44:25.213309 7f5c8bff40 Generated table #1458@0: 1370 keys, 340949 bytes
-2026/11/22-12:44:25.213445 7f5c8bff40 Compacted 1@0 + 1@1 files => 340949 bytes
-2026/11/22-12:44:25.219684 7f5c8bff40 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/11/22-16:29:05.763494 7f5c8bff40 Level-0 table #1460: started
-2026/11/22-16:29:05.849664 7f5c8bff40 Level-0 table #1460: 703485 bytes OK
-2026/11/22-16:29:05.858218 7f5c8bff40 Delete type=2 #1456
-2026/11/22-16:29:05.858688 7f5c8bff40 Delete type=0 #1457
-2026/11/22-16:29:05.863712 7f5c8bff40 Delete type=2 #1454
-2026/11/22-16:29:05.912824 7f5c8bff40 Manual compaction at level-0 from '!scenes!0EKuiMlUj7NoUNRP' @ 72057594037927935 : 1 .. '!scenes.walls!zQazBQw3nC5MmEnF.4iL87XbDhYd8f02B' @ 0 : 0; will stop at '!scenes.walls!cZcsnvBnKLKmFWip.zP7O7kmb57UQ88F2' @ 148634 : 1
-2026/11/22-16:29:05.912875 7f5c8bff40 Compacting 1@0 + 1@1 files
-2026/11/22-16:29:05.981462 7f5c8bff40 Generated table #1461@0: 1439 keys, 367151 bytes
-2026/11/22-16:29:05.981560 7f5c8bff40 Compacted 1@0 + 1@1 files => 367151 bytes
-2026/11/22-16:29:05.988198 7f5c8bff40 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/11/22-16:29:05.988657 7f5c8bff40 Delete type=2 #1460
-2026/11/22-16:29:05.990262 7f5c8bff40 Delete type=2 #1458
-2026/11/22-16:29:06.046126 7f5c8bff40 Manual compaction at level-0 from '!scenes.walls!cZcsnvBnKLKmFWip.zP7O7kmb57UQ88F2' @ 148634 : 1 .. '!scenes.walls!zQazBQw3nC5MmEnF.4iL87XbDhYd8f02B' @ 0 : 0; will stop at (end)
+2026/11/25-18:38:22.434 3d68 Recovering log #1464
+2026/11/25-18:38:22.434 3d68 Level-0 table #1466: started
+2026/11/25-18:38:22.437 3d68 Level-0 table #1466: 106154 bytes OK
+2026/11/25-18:38:22.437 3d68 Delete type=0 #1464
+2026/11/25-18:38:22.437 3d68 Delete type=3 #1463
+2026/11/25-18:38:22.765 6798 Compacting 2@0 + 0@1 files
+2026/11/25-18:38:22.769 6798 Generated table #1468@0: 1475 keys, 375744 bytes
+2026/11/25-18:38:22.769 6798 Compacted 2@0 + 0@1 files => 375744 bytes
+2026/11/25-18:38:22.773 6798 compacted to: files[ 0 1 0 0 0 0 0 ]
