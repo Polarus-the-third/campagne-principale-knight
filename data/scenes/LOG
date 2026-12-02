@@ -1,11 +1,24 @@
-2026/12/02-19:29:15.297 c0fc Recovering log #1467
-2026/12/02-19:29:15.297 c0fc Level-0 table #1470: started
-2026/12/02-19:29:15.297 c0fc Level-0 table #1470: 8232 bytes OK
-2026/12/02-19:29:15.304 c0fc Delete type=2 #1461
-2026/12/02-19:29:15.304 c0fc Delete type=2 #1466
-2026/12/02-19:29:15.304 c0fc Delete type=0 #1467
-2026/12/02-19:29:15.304 c0fc Delete type=3 #1465
-2026/12/02-19:29:15.647 c8c8 Compacting 1@0 + 1@1 files
-2026/12/02-19:29:15.654 c8c8 Generated table #1472@0: 1475 keys, 375744 bytes
-2026/12/02-19:29:15.654 c8c8 Compacted 1@0 + 1@1 files => 375744 bytes
-2026/12/02-19:29:15.654 c8c8 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/02-19:36:27.090320 7f6972ef40 Recovering log #1471
+2026/12/02-19:36:27.111718 7f6972ef40 Level-0 table #1474: started
+2026/12/02-19:36:27.182612 7f6972ef40 Level-0 table #1474: 571920 bytes OK
+2026/12/02-19:36:27.207292 7f6972ef40 Delete type=2 #1470
+2026/12/02-19:36:27.207555 7f6972ef40 Delete type=3 #1469
+2026/12/02-19:36:27.207719 7f6972ef40 Delete type=2 #1468
+2026/12/02-19:36:27.208507 7f6972ef40 Delete type=0 #1471
+2026/12/02-19:36:31.711179 7d52e22f40 Compacting 1@0 + 1@1 files
+2026/12/02-19:36:31.786275 7d52e22f40 Generated table #1476@0: 1735 keys, 448968 bytes
+2026/12/02-19:36:31.786391 7d52e22f40 Compacted 1@0 + 1@1 files => 448968 bytes
+2026/12/02-19:36:31.793389 7d52e22f40 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/02-22:46:48.850508 7d52e22f40 Level-0 table #1478: started
+2026/12/02-22:46:48.957173 7d52e22f40 Level-0 table #1478: 906411 bytes OK
+2026/12/02-22:46:48.965152 7d52e22f40 Delete type=0 #1475
+2026/12/02-22:46:48.971168 7d52e22f40 Delete type=2 #1472
+2026/12/02-22:46:48.973279 7d52e22f40 Delete type=2 #1474
+2026/12/02-22:46:49.057274 7d52e22f40 Manual compaction at level-0 from '!scenes!0EKuiMlUj7NoUNRP' @ 72057594037927935 : 1 .. '!scenes.walls!zQazBQw3nC5MmEnF.4iL87XbDhYd8f02B' @ 0 : 0; will stop at '!scenes.walls!eFndn0Zh8OzAuQan.s3JSzqcfrXRrTLhT' @ 153218 : 1
+2026/12/02-22:46:49.057320 7d52e22f40 Compacting 1@0 + 1@1 files
+2026/12/02-22:46:49.128992 7d52e22f40 Generated table #1479@0: 1794 keys, 472926 bytes
+2026/12/02-22:46:49.129090 7d52e22f40 Compacted 1@0 + 1@1 files => 472926 bytes
+2026/12/02-22:46:49.135204 7d52e22f40 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/02-22:46:49.135654 7d52e22f40 Delete type=2 #1476
+2026/12/02-22:46:49.136928 7d52e22f40 Delete type=2 #1478
+2026/12/02-22:46:49.196598 7d52e22f40 Manual compaction at level-0 from '!scenes.walls!eFndn0Zh8OzAuQan.s3JSzqcfrXRrTLhT' @ 153218 : 1 .. '!scenes.walls!zQazBQw3nC5MmEnF.4iL87XbDhYd8f02B' @ 0 : 0; will stop at (end)

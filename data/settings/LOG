@@ -1,5 +1,24 @@
-2026/12/02-19:29:15.314 d964 Recovering log #1403
-2026/12/02-19:29:15.314 d964 Level-0 table #1405: started
-2026/12/02-19:29:15.314 d964 Level-0 table #1405: 26996 bytes OK
-2026/12/02-19:29:15.324 d964 Delete type=0 #1403
-2026/12/02-19:29:15.324 d964 Delete type=3 #1401
+2026/12/02-19:36:27.318045 7f53ffef40 Recovering log #1406
+2026/12/02-19:36:27.320038 7f53ffef40 Level-0 table #1408: started
+2026/12/02-19:36:27.334141 7f53ffef40 Level-0 table #1408: 26455 bytes OK
+2026/12/02-19:36:27.358923 7f53ffef40 Delete type=3 #1404
+2026/12/02-19:36:27.359161 7f53ffef40 Delete type=0 #1406
+2026/12/02-19:36:27.360903 7d52e22f40 Compacting 4@0 + 0@1 files
+2026/12/02-19:36:27.376229 7d52e22f40 Generated table #1410@0: 82 keys, 12420 bytes
+2026/12/02-19:36:27.376445 7d52e22f40 Compacted 4@0 + 0@1 files => 12420 bytes
+2026/12/02-19:36:27.388152 7d52e22f40 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/02-19:36:27.388654 7d52e22f40 Delete type=2 #1402
+2026/12/02-19:36:27.389047 7d52e22f40 Delete type=2 #1408
+2026/12/02-19:36:27.389322 7d52e22f40 Delete type=2 #1397
+2026/12/02-19:36:27.389558 7d52e22f40 Delete type=2 #1405
+2026/12/02-22:46:48.974555 7d52e22f40 Level-0 table #1412: started
+2026/12/02-22:46:48.990831 7d52e22f40 Level-0 table #1412: 27289 bytes OK
+2026/12/02-22:46:49.027080 7d52e22f40 Delete type=0 #1409
+2026/12/02-22:46:49.138684 7d52e22f40 Manual compaction at level-0 from '!settings!1ErCuNDklfA7trdl' @ 72057594037927935 : 1 .. '!settings!yJJ0hUOGPWueKnCT' @ 0 : 0; will stop at '!settings!ukOHfoj4y3Mw4Io6' @ 2665 : 1
+2026/12/02-22:46:49.138735 7d52e22f40 Compacting 1@0 + 1@1 files
+2026/12/02-22:46:49.151741 7d52e22f40 Generated table #1413@0: 82 keys, 12408 bytes
+2026/12/02-22:46:49.151837 7d52e22f40 Compacted 1@0 + 1@1 files => 12408 bytes
+2026/12/02-22:46:49.159682 7d52e22f40 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/02-22:46:49.159981 7d52e22f40 Delete type=2 #1410
+2026/12/02-22:46:49.160354 7d52e22f40 Delete type=2 #1412
+2026/12/02-22:46:49.196657 7d52e22f40 Manual compaction at level-0 from '!settings!ukOHfoj4y3Mw4Io6' @ 2665 : 1 .. '!settings!yJJ0hUOGPWueKnCT' @ 0 : 0; will stop at (end)
