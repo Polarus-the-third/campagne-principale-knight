@@ -1,5 +1,1 @@
-2026/12/09-19:15:11.741 10e4 Log #1133: 0 ops saved to Table #1136 OK
-2026/12/09-19:15:11.741 10e4 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/journal/001133.log: OK
-2026/12/09-19:15:11.741 10e4 Table #1135: 14 entries OK
-2026/12/09-19:15:11.741 10e4 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/journal/MANIFEST-001131: OK
-2026/12/09-19:15:11.746 10e4 **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/journal; recovered 1 files; 10026 bytes. Some data may have been lost. ****
+2026/12/09-19:15:11.749 10e4 Delete type=3 #1

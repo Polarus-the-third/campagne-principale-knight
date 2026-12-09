@@ -1,8 +1,2 @@
-2026/12/09-19:15:11.519 15dc Log #2412: 0 ops saved to Table #2417 OK
-2026/12/09-19:15:11.519 15dc Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/actors/002412.log: OK
-2026/12/09-19:15:11.521 15dc Table #2411: 693 entries OK
-2026/12/09-19:15:11.521 15dc Table #2414: 639 entries OK
-2026/12/09-19:15:11.531 15dc Table #2415: 1083 entries OK
-2026/12/09-19:15:11.534 15dc Table #2416: 937 entries OK
-2026/12/09-19:15:11.534 15dc Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/actors/MANIFEST-002365: OK
-2026/12/09-19:15:11.537 15dc **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/actors; recovered 4 files; 7670565 bytes. Some data may have been lost. ****
+2026/12/09-19:15:11.543 15dc Delete type=3 #1
+2026/12/09-19:15:11.543 418c Moved #2414 to level-1 2117677 bytes OK: files[ 3 1 0 0 0 0 0 ]

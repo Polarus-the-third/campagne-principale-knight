@@ -1,4 +1,1 @@
-2026/12/09-19:15:11.588 2bdc Log #999: 0 ops saved to Table #1000 OK
-2026/12/09-19:15:11.588 2bdc Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/cards/000999.log: OK
-2026/12/09-19:15:11.589 2bdc Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/cards/MANIFEST-000997: OK
-2026/12/09-19:15:11.589 2bdc **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/cards; recovered 0 files; 0 bytes. Some data may have been lost. ****
+2026/12/09-19:15:11.605 2bdc Delete type=3 #1
