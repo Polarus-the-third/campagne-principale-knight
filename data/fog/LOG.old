@@ -1,14 +1,8 @@
-2026/12/02-19:29:15.213 d964 Recovering log #1586
-2026/12/02-19:29:15.214 d964 Level-0 table #1588: started
-2026/12/02-19:29:15.214 d964 Level-0 table #1588: 44269 bytes OK
-2026/12/02-19:29:15.214 d964 Delete type=0 #1586
-2026/12/02-19:29:15.214 d964 Delete type=3 #1584
-2026/12/02-19:29:15.214 c8c8 Compacting 4@0 + 0@1 files
-2026/12/02-19:29:15.234 c8c8 Generated table #1590@0: 141 keys, 2166147 bytes
-2026/12/02-19:29:15.234 c8c8 Generated table #1591@0: 61 keys, 798203 bytes
-2026/12/02-19:29:15.234 c8c8 Compacted 4@0 + 0@1 files => 2964350 bytes
-2026/12/02-19:29:15.234 c8c8 compacted to: files[ 0 4 0 0 0 0 0 ]
-2026/12/02-19:29:15.234 c8c8 Delete type=2 #1579
-2026/12/02-19:29:15.234 c8c8 Delete type=2 #1580
-2026/12/02-19:29:15.234 c8c8 Delete type=2 #1585
-2026/12/02-19:29:15.234 c8c8 Delete type=2 #1588
+2026/12/09-19:15:11.674 2bdc Log #1605: 0 ops saved to Table #1611 OK
+2026/12/09-19:15:11.674 2bdc Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/fog/001605.log: OK
+2026/12/09-19:15:11.674 2bdc Table #1607: 176 entries OK
+2026/12/09-19:15:11.682 2bdc Table #1608: 94 entries OK
+2026/12/09-19:15:11.683 2bdc Table #1609: 151 entries OK
+2026/12/09-19:15:11.687 2bdc Table #1610: 90 entries OK
+2026/12/09-19:15:11.689 2bdc Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/fog/MANIFEST-001592: OK
+2026/12/09-19:15:11.689 2bdc **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/fog; recovered 4 files; 7848282 bytes. Some data may have been lost. ****

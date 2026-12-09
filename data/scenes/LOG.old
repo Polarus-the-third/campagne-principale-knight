@@ -1,11 +1,5 @@
-2026/12/02-19:29:15.297 c0fc Recovering log #1467
-2026/12/02-19:29:15.297 c0fc Level-0 table #1470: started
-2026/12/02-19:29:15.297 c0fc Level-0 table #1470: 8232 bytes OK
-2026/12/02-19:29:15.304 c0fc Delete type=2 #1461
-2026/12/02-19:29:15.304 c0fc Delete type=2 #1466
-2026/12/02-19:29:15.304 c0fc Delete type=0 #1467
-2026/12/02-19:29:15.304 c0fc Delete type=3 #1465
-2026/12/02-19:29:15.647 c8c8 Compacting 1@0 + 1@1 files
-2026/12/02-19:29:15.654 c8c8 Generated table #1472@0: 1475 keys, 375744 bytes
-2026/12/02-19:29:15.654 c8c8 Compacted 1@0 + 1@1 files => 375744 bytes
-2026/12/02-19:29:15.654 c8c8 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/09-19:15:11.800 10e4 Log #1477: 0 ops saved to Table #1480 OK
+2026/12/09-19:15:11.800 10e4 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/scenes/001477.log: OK
+2026/12/09-19:15:11.802 10e4 Table #1479: 1794 entries OK
+2026/12/09-19:15:11.804 10e4 Archiving C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/scenes/MANIFEST-001473: OK
+2026/12/09-19:15:11.805 10e4 **** Repaired leveldb C:/Users/rozierf/AppData/Local/FoundryVTT/Data/worlds/campagne-principale-knight/data/scenes; recovered 1 files; 472926 bytes. Some data may have been lost. ****
