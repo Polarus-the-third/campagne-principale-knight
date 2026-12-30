@@ -1,9 +1,24 @@
-2026/12/29-17:50:56.807 50a4 Recovering log #1492
-2026/12/29-17:50:56.807 50a4 Level-0 table #1494: started
-2026/12/29-17:50:56.808 50a4 Level-0 table #1494: 52719 bytes OK
-2026/12/29-17:50:56.810 50a4 Delete type=0 #1492
-2026/12/29-17:50:56.810 50a4 Delete type=3 #1491
-2026/12/29-17:50:57.230 4c2c Compacting 2@0 + 0@1 files
-2026/12/29-17:50:57.241 4c2c Generated table #1496@0: 1850 keys, 498334 bytes
-2026/12/29-17:50:57.241 4c2c Compacted 2@0 + 0@1 files => 498334 bytes
-2026/12/29-17:50:57.241 4c2c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/30-19:58:18.067527 7f3fffef40 Recovering log #1499
+2026/12/30-19:58:18.088383 7f3fffef40 Level-0 table #1502: started
+2026/12/30-19:58:18.114956 7f3fffef40 Level-0 table #1502: 140978 bytes OK
+2026/12/30-19:58:18.138341 7f3fffef40 Delete type=0 #1499
+2026/12/30-19:58:18.138806 7f3fffef40 Delete type=2 #1498
+2026/12/30-19:58:18.138951 7f3fffef40 Delete type=2 #1496
+2026/12/30-19:58:18.140071 7f3fffef40 Delete type=3 #1497
+2026/12/30-19:58:25.965644 7f3de78f40 Compacting 1@0 + 1@1 files
+2026/12/30-19:58:26.034477 7f3de78f40 Generated table #1504@0: 1705 keys, 433611 bytes
+2026/12/30-19:58:26.034604 7f3de78f40 Compacted 1@0 + 1@1 files => 433611 bytes
+2026/12/30-19:58:26.042602 7f3de78f40 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/30-23:05:42.747630 7f3de78f40 Level-0 table #1506: started
+2026/12/30-23:05:42.790393 7f3de78f40 Level-0 table #1506: 282847 bytes OK
+2026/12/30-23:05:42.797020 7f3de78f40 Delete type=0 #1503
+2026/12/30-23:05:42.799274 7f3de78f40 Delete type=2 #1500
+2026/12/30-23:05:42.799612 7f3de78f40 Delete type=2 #1502
+2026/12/30-23:05:42.907535 7f3de78f40 Manual compaction at level-0 from '!scenes!0EKuiMlUj7NoUNRP' @ 72057594037927935 : 1 .. '!scenes.walls!zQazBQw3nC5MmEnF.4iL87XbDhYd8f02B' @ 0 : 0; will stop at '!scenes.tokens.delta!TD6SFG9HgIZAIxtL.eBi8lIXsAw8p17mm.eBi8lIXsAw8p17mm' @ 156697 : 1
+2026/12/30-23:05:42.907582 7f3de78f40 Compacting 1@0 + 1@1 files
+2026/12/30-23:05:42.970338 7f3de78f40 Generated table #1507@0: 1721 keys, 444031 bytes
+2026/12/30-23:05:42.970439 7f3de78f40 Compacted 1@0 + 1@1 files => 444031 bytes
+2026/12/30-23:05:42.975743 7f3de78f40 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/30-23:05:42.976132 7f3de78f40 Delete type=2 #1504
+2026/12/30-23:05:42.976744 7f3de78f40 Delete type=2 #1506
+2026/12/30-23:05:42.999287 7f3de78f40 Manual compaction at level-0 from '!scenes.tokens.delta!TD6SFG9HgIZAIxtL.eBi8lIXsAw8p17mm.eBi8lIXsAw8p17mm' @ 156697 : 1 .. '!scenes.walls!zQazBQw3nC5MmEnF.4iL87XbDhYd8f02B' @ 0 : 0; will stop at (end)

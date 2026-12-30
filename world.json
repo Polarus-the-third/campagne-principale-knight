@@ -8,10 +8,10 @@
     "minimum": "14",
     "verified": "14.368"
   },
-  "systemVersion": "3.58.37",
-  "lastPlayed": "Tue Dec 29 2026 17:50:57 GMT+0100 (heure normale d’Europe centrale)",
+  "systemVersion": "3.58.39",
+  "lastPlayed": "Wed Dec 30 2026 23:05:37 GMT+0000 (Coordinated Universal Time)",
   "safeMode": false,
-  "playtime": 2553858,
+  "playtime": 2565080,
   "background": "modules/knight-compendium/assets/npc/arthur.webp",
   "joinTheme": "default",
   "flags": {}
